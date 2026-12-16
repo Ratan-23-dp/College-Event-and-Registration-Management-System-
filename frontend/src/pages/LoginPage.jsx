@@ -53,8 +53,8 @@ export default function LoginPage() {
             <GraduationCap size={22} />
           </div>
           <div>
-            <div className="brand-title">College Event System</div>
-            <div className="brand-subtitle">College Event & Registration Management</div>
+            <div className="brand-title">FestFlow</div>
+            <div className="brand-subtitle">Campus Event & Registration Portal</div>
           </div>
         </div>
 

@@ -1,6 +1,6 @@
-# College Event and Registration Management System
+# FestFlow
 
-A web-based College Event and Registration Management System designed to simplify event creation, management, and student registration. The platform allows college administrators and organizers to manage events while students can explore upcoming events and register online.
+FestFlow is a web-based college event and registration platform designed to simplify event creation, management, and student registration. College administrators and organizers can manage events while students explore upcoming events and register online.
 
 ## 🎯 Project Objective
 

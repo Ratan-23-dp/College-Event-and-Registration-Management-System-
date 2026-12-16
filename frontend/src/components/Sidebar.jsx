@@ -48,8 +48,8 @@ export default function Sidebar({ user, activeTab, onSelectTab, unreadCount, onL
             <GraduationCap size={21} />
           </div>
           <div>
-            <div className="brand-title">College Events</div>
-            <div className="brand-subtitle">Student System</div>
+            <div className="brand-title">FestFlow</div>
+            <div className="brand-subtitle">Campus Events</div>
           </div>
         </div>
 
