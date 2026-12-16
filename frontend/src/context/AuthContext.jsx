@@ -21,10 +21,9 @@ export function AuthProvider({ children }) {
     }
   }, []);
 
-  useEffect(() => {
-    localStorage.removeItem('campus_event_token');
-    refreshProfile();
-  }, [refreshProfile]);
+	useEffect(() => {
+ 	 refreshProfile();
+	}, [refreshProfile]);
 
   const login = async (email, password, expectedRole) => {
     const data = await apiRequest('/auth/login', {
