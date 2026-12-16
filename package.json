@@ -1,0 +1,16 @@
+{
+  "name": "college-event-registration-system",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Assignment 3: College Event & Registration Management System (Express + MongoDB + React)",
+  "scripts": {
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "start:backend": "npm --prefix backend start",
+    "seed": "npm --prefix backend run seed",
+    "create-admin": "npm --prefix backend run create-admin",
+    "remove-demo-accounts": "npm --prefix backend run remove-demo-accounts",
+    "test": "npm --prefix backend test",
+    "build:frontend": "npm --prefix frontend run build"
+  }
+}

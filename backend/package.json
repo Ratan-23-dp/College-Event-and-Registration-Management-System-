@@ -1,0 +1,27 @@
+{
+  "name": "college-event-backend",
+  "version": "1.0.0",
+  "description": "Backend API for College Event & Registration Management System",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "seed": "node src/seed/seedData.js",
+    "create-admin": "node src/seed/createAdmin.js",
+    "remove-demo-accounts": "node src/seed/removeDemoAccounts.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "college-event-registration-system": "file:..",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.9.5"
+  },
+  "devDependencies": {
+    "supertest": "^7.0.0"
+  }
+}
