@@ -7,9 +7,7 @@
   "scripts": {
     "start": "node src/server.js",
     "dev": "node --watch src/server.js",
-    "seed": "node src/seed/seedData.js",
     "create-admin": "node src/seed/createAdmin.js",
-    "remove-demo-accounts": "node src/seed/removeDemoAccounts.js",
     "test": "node --test tests/*.test.js"
   },
   "dependencies": {
